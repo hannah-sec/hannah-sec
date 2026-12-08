@@ -1,4 +1,14 @@
-## Hi there 👋
+## Hi, I'm Hannah 👋
+I'm currently learning IT with a cyber security major in **Macquarie University**(Sydney, Australia).
+I'm interested in **SOC, blue team, cloud security**.
+
+## 📂 Projects
+
+## 📝Certifications
+
+## 🛠️Skill&techniques
+
+## 📞 Contact Information
 
 <!--
 **hannah-sec/hannah-sec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
